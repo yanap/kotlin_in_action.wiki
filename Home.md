@@ -1,1 +1,4 @@
 Welcome to the kotlin_in_action wiki!
+
+KotlinはJavaと親和性が高いのでJavaのデザインパターンの勉強をすることで
+Kotlinをコーディングする力も上がるそうです。
